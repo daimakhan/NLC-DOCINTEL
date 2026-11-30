@@ -1,0 +1,5 @@
+{
+    "threshold": 0.44999999999999984,
+    "model": "Random Forest",
+    "feature_count": 25
+}

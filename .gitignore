@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+.venv312/
+venv/
+
+# Sensitive files
+.env
+.env.*
+
+# Datasets and sample documents
+pdfs/
+sroie/
+word files/
+model_test/
+
+# Generated test images
+test_highlighted.png
+test_mask.png
+copy_move_highlighted.png
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Additional datasets and folders
+dataset/
+images/
+aiforge/
+.vscode/
+
+# Large training files
+*.pt
+*.pth
